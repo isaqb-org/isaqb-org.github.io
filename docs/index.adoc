@@ -87,6 +87,19 @@ image:https://img.shields.io/github/issues-closed/isaqb-org/foundation-exam-ques
 Please note: currently only those modules already converted to the AsciiDoc build toolchain can be found here, the others are available only via the official https://isaqb.com[iSAQB^(R)^ website].
 
 
+[#_advanced_level_examination]
+=== Examination
+
+==== Examination Rules
+* https://public.isaqb.org/examination-advanced/examination-rules-de.pdf[**Prüfungsregeln**]
+* https://public.isaqb.org/examination-advanced/examination-rules-en.pdf[**Examination Rules**]
+
+==== Sample Task
+* https://public.isaqb.org/examination-advanced/sample-task-bigspender-de.pdf[**Beispielaufgabe BigSpender**]
+* https://public.isaqb.org/examination-advanced/sample-task-bigspender-en.pdf[**Sample Task BigSpender**]
+
+- - -
+
 === https://public.isaqb.org/curriculum-adoc/[ADOC]
 
 **Architecture Documentation**
