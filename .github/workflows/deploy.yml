@@ -38,8 +38,6 @@ jobs:
         run: |
           # Logo is a link (data-uri is off), so ship it next to index.html.
           cp -r docs/images build/images
-          # Advanced Level examination rules and sample task, linked from index.adoc.
-          cp -r docs/examination-advanced build/examination-advanced
           # Preserve the custom domain.
           if [ -f CNAME ]; then cp CNAME build/CNAME; fi
           # Drop the throwaway stub output; only the landing page is published.
