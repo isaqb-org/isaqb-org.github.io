@@ -2,8 +2,10 @@
 :TOC: right
 :last-update-label!:
 :revremark!:
+// The footer with version, build date and links is in docinfo-footer.html.
+:nofooter:
 
-// Hide the version/date details block under the title (it also appears in the footer).
+// Hide the version/date details block under the title (the footer shows both).
 ++++
 <style>
 #header .details { display: none; }
